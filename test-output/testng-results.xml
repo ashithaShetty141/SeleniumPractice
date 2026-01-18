@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-10T23:45:39 IST" name="Suite" finished-at="2025-11-10T23:46:21 IST" duration-ms="41841">
+    <groups>
+    </groups>
+    <test started-at="2025-11-10T23:45:39 IST" name="Sumit Order and Payment" finished-at="2025-11-10T23:46:21 IST" duration-ms="41841">
+      <class name="Framework.Test.OrderPayment">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Framework.Test.OrderPayment@5dd1c9f2]" started-at="2025-11-10T23:46:04 IST" name="launchApplication" finished-at="2025-11-10T23:46:08 IST" duration-ms="4228" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="payment()[pri:0, instance:Framework.Test.OrderPayment@5dd1c9f2]" started-at="2025-11-10T23:46:08 IST" name="payment" finished-at="2025-11-10T23:46:20 IST" duration-ms="11924" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- payment -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Framework.Test.OrderPayment@5dd1c9f2]" started-at="2025-11-10T23:46:20 IST" name="tearDown" finished-at="2025-11-10T23:46:21 IST" duration-ms="255" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Framework.Test.OrderPayment -->
+      <class name="Framework.Test.SumitOrder">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Framework.Test.SumitOrder@6fb365ed]" started-at="2025-11-10T23:45:39 IST" name="launchApplication" finished-at="2025-11-10T23:45:47 IST" duration-ms="7855" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="VerifyAndPlaceOrder(java.util.HashMap)[pri:0, instance:Framework.Test.SumitOrder@6fb365ed]" started-at="2025-11-10T23:45:47 IST" name="VerifyAndPlaceOrder" data-provider="getData" finished-at="2025-11-10T23:45:56 IST" duration-ms="8938" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=$Ashithashetty555, product=ADIDAS ORIGINAL, email=ashithashetty555@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyAndPlaceOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Framework.Test.SumitOrder@6fb365ed]" started-at="2025-11-10T23:45:56 IST" name="tearDown" finished-at="2025-11-10T23:45:56 IST" duration-ms="316" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Framework.Test.SumitOrder@6fb365ed]" started-at="2025-11-10T23:45:57 IST" name="launchApplication" finished-at="2025-11-10T23:45:58 IST" duration-ms="1785" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="VerifyAndPlaceOrder(java.util.HashMap)[pri:0, instance:Framework.Test.SumitOrder@6fb365ed]" started-at="2025-11-10T23:45:58 IST" name="VerifyAndPlaceOrder" data-provider="getData" finished-at="2025-11-10T23:46:03 IST" duration-ms="5185" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=AS141Ash, product=ZARA COAT 3, email=AS141@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyAndPlaceOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Framework.Test.SumitOrder@6fb365ed]" started-at="2025-11-10T23:46:04 IST" name="tearDown" finished-at="2025-11-10T23:46:04 IST" duration-ms="251" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Framework.Test.SumitOrder -->
+    </test> <!-- Sumit Order and Payment -->
+  </suite> <!-- Suite -->
+</testng-results>
